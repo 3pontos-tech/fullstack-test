@@ -50,8 +50,10 @@ como base para estudos, testes técnicos ou evolução futura.
 
 ## Níveis e critérios de aceite
 
-No projeto disponível no [Figma](https://www.figma.com/design/ljmTcw9ywnfC7ZNv4zIgNO/Fullstack-Challenge---3Pontos?node-id=3921-2112&p=f&t=UjHL3cgxWQx732IW-0), você encontrará **versões da interface**, cada uma representando um **nível de
+No projeto disponível no [Figma](https://bit.ly/3pontos-fs-challenge-figma), você encontrará **versões da interface**, cada uma representando um **nível de
 complexidade** e refinamento visual correspondente a diferentes níveis de senioridade.
+
+> Senha do figma: 'pontopontoponto'
 
 Com base nessas telas, você deverá analisar a UI e modelar o sistema seguindo os critérios definidos abaixo:
 
@@ -84,9 +86,9 @@ Você deverá utilizar o layout como base para modelar os dados do projeto, util
 Cada etapa implementada deve ser versionada com commits no seguinte formato:
 
 ```
-git commit -m "feat(stage-1): sua-mensagem-de-preferencia-em-ingles"
-git commit -m "feat(stage-2): sua-mensagem-de-preferencia-em-ingles"
-git commit -m "feat(stage-3): sua-mensagem-de-preferencia-em-ingles"
+git commit -m "feat(panel): sua-mensagem-de-preferencia-em-ingles"
+git commit -m "feat(component): sua-mensagem-de-preferencia-em-ingles"
+git commit -m "feat(anything): sua-mensagem-de-preferencia-em-ingles"
 ```
 
 > Caso algum ponto do projeto não esteja claro, registre suas suposições no final do `README.md`.
@@ -98,21 +100,21 @@ git commit -m "feat(stage-3): sua-mensagem-de-preferencia-em-ingles"
 
 ### 1. Submissão do Projeto
 
-1. Clone este repositório em sua máquina.
-2. Crie uma nova branch chamada `feature/seu-nome`.
-3. Crie um repositório próprio com um nome aleatório e envie sua solução para lá.
-4. Abra um Pull Request para a branch `main` do **seu repositório pessoal**.
-5. Envie um e-mail para `daniel@3pontos.com` com uma breve apresentação sobre você e o link do Pull Request.
-6. Mencione a equipe `@3pontos-tech` na descrição do PR.
+1. Crie um novo repositório utilizando este template (no topo da pagina, no botão verde "Use this template");
+2. Crie uma branch `develop` e faça todo o desenvolvimento nela;
+3. Abra um Pull Request para a branch `main` do **seu repositório pessoal**.
+4. Envie um e-mail para `daniel@3pontos.com` com uma breve apresentação sobre você e o link do Pull Request.
+5. Aguarde nossa resposta.
 
-> **Atenção**
-> Não abra o Pull Request neste repositório principal (`3pontos/teste-fullstack`). Ele será automaticamente fechado.
-> Subir seu código em um repositório próprio evita cópias e garante a originalidade do seu processo.
+> Data de entrega: **01/10/2025** às **13:00h**
+> Você pode acompanhar outras submissões e discussões sobre no [Discord da 3Pontos](https://bit.ly/3pontos-discord).
 
 ### 2. Entrevista Técnica
 
 Caso avance para a próxima fase, você participará de uma conversa com o time técnico. Vamos discutir suas decisões,
 entender seu raciocínio e trocar ideias de forma descontraída e técnica ao mesmo tempo.
+
+> Data das entrevistas: 02/10 ~ 03/10 na parte da tarde.
 
 ### 3. Conversa com a Liderança
 
@@ -136,4 +138,4 @@ Se tudo estiver alinhado, você receberá nossa proposta para integrar o time of
 
 - [@jeffersongoncalves](https://github.com/jeffersongoncalves) pelo setup inicial do Filament V4 Beta.
 - [@nexturhe4rt](https://github.com/nexturhe4rt) pelo UI feita.
-- [@usb777](https://github.com/gvieira18) pelo setup inicial do projeto.
+- [@gvieira18 - vulgo usb777](https://github.com/gvieira18) pelo setup inicial do projeto.
